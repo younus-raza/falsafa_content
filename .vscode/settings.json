@@ -1,0 +1,8 @@
+{
+    "python.analysis.extraPaths": ["./falsafa_content"],
+    "python.testing.pytestArgs": [
+        "falsafa_content"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}

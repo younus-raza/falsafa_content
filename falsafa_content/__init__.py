@@ -1,0 +1,2 @@
+from .war_and_piece_async_web_scraper import WarAndPeaceScraper
+from .war_and_piece_web_scraper import WarAndPeaceScraper

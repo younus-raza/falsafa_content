@@ -1,0 +1,28 @@
+#+TITLE: Ash-aar Mere
+#+AUTHOR: Jan Nisar Akhtar
+#+DATE: 2025-11-23
+#+KEYWORDS: poetry, urdu
+
+* Ash-aar Mere
+
+#+BEGIN_VERSE
+Ash-aar mere yoon to zamaane ke liye he
+Kuch sher faqat unko sunaane ke liye hain
+
+Ab yeh bhi theek nahi ke har dard mitaa den
+Huch dard kaleje se lagaane ke liye hain
+
+Aankhon me jo bhar loge to kaanton se chubhenge
+Ye khwaab to palkon pe sajaane ke liye hain
+
+Deshoon tere haathon ko to lagta hai tere haath
+Mandir mein faqat deep jalane ke liye hain
+
+Socho to badi cheez hai tahzeeb badan ki
+Verna to badan aag bujaane ke liye hai
+
+Ye ilm ka sauda, ye risaale ye kitaaben
+Ek shakhs ki yaadon ko bhulaane ke liye hain
+#+END_VERSE
+
+** Notes
